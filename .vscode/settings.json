@@ -1,0 +1,7 @@
+{
+    "python.testing.pytestArgs": [
+        "copilot-refactor-lab"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}
